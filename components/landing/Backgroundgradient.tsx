@@ -1,6 +1,6 @@
 export function BackgroundGradient() {
   return (
-    <div className="fixed inset-0 -z-0 overflow-hidden">
+    <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
       {/* Base gradient background */}
       <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-muted/20" />
 
@@ -40,13 +40,13 @@ export function BackgroundGradient() {
 
 export function HeroGradient() {
   return (
-    <>
+    <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
       {/* Hero-specific gradient overlay */}
       <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5" />
       <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
 
       {/* Radial gradient accent for hero */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 h-[500px] w-[800px] rounded-full bg-primary/10 blur-3xl" />
-    </>
+    </div>
   );
 }

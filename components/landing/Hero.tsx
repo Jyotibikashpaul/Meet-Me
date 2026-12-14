@@ -8,7 +8,7 @@ import { MotionDiv } from '../ui/motion-div'
 
 function Hero() {
     return (
-        <section className='realtive overflow-hidden'>
+        <section className='relative overflow-hidden'>
             <HeroGradient></HeroGradient>
             <div className='relative section-container section-padding'>
                 <div className='text-center'>

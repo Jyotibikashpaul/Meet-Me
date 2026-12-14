@@ -3,8 +3,8 @@ import Link from "next/link";
 
 export default function CtaSection() {
   return (
-    <section className="section-container section-padding">
-      <div className="border rounded-lg p-8 sm:p-12 text-center">
+    <section className="relative z-10 section-container section-padding">
+      <div className="rounded-lg p-8 sm:p-12 text-center">
         <div className="max-w-2xl mx-auto">
           <h2>Stop learning alone</h2>
           <p className="text-lg mb-8">
