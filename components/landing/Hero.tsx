@@ -5,6 +5,7 @@ import { RocketIcon, SparkleIcon, ZapIcon } from 'lucide-react'
 import { Button } from '../ui/button'
 import Link from 'next/link'
 import { MotionDiv } from '../ui/motion-div'
+import { SignUpButton } from '@clerk/nextjs'
 
 function Hero() {
     return (
@@ -30,7 +31,8 @@ function Hero() {
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                     >
-                        <Link href="/sign-up">
+                        {/* <Link href="/sign-up"> */}
+                        <SignUpButton>
                             <Button
                                 size="lg"
                                 className="link-button hero-button-outline group"
@@ -42,7 +44,9 @@ function Hero() {
                                     </span>
                                 </span>
                             </Button>
-                        </Link>
+                        </SignUpButton>
+                            
+                        {/* </Link> */}
                     </MotionDiv>
                     <MotionDiv
                         initial={{ opacity: 0, y: 20 }}

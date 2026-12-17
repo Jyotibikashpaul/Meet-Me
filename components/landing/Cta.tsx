@@ -1,5 +1,6 @@
+import { SignUpButton } from "@clerk/nextjs";
 import { Button } from "../ui/button";
-import Link from "next/link";
+// import Link from "next/link";
 
 export default function CtaSection() {
   return (
@@ -11,9 +12,12 @@ export default function CtaSection() {
             Get matched with someone who&apos;s learning the same things. Hold
             each other accountable. Make real progress.
           </p>
-          <Link href="/sign-up">
-            <Button size="lg">Try it free</Button>
-          </Link>
+          {/* <Link href="/sign-up"> */}
+          <SignUpButton>
+              <Button size="lg">Try it for free</Button>
+          </SignUpButton>
+          
+          {/* </Link> */}
         </div>
       </div>
     </section>
